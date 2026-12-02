@@ -315,8 +315,8 @@
       "sclass": "plan"
     }
   ],
-  "evidence_intro_vi": "Khu vực tổng hợp minh chứng bằng liên kết/QR để hội đồng và bạn bè quốc tế truy cập nhanh. (Các ô dưới đây là chỗ chờ – biên tập viên chèn link/ảnh thật trước khi nộp.)",
-  "evidence_intro_en": "A hub gathering evidence via links/QR for the jury and international audiences. (The tiles below are placeholders — insert real links/images before submission.)",
+  "evidence_intro_vi": "Tổng hợp tư liệu, hình ảnh và liên kết về các hoạt động của dự án để cộng đồng và bạn bè quốc tế thuận tiện tìm hiểu.",
+  "evidence_intro_en": "A collection of resources, images and links about the project's activities for local communities and international audiences.",
   "media": [
     {
       "icon": "▶",
@@ -460,8 +460,8 @@
       "v_en": "Cao Bang province, Vietnam"
     }
   ],
-  "note_vi": "Website phân định rõ các hoạt động đã triển khai với những nội dung đề xuất, định hướng phát triển. Các hoạt động cộng đồng được tổ chức trên nguyên tắc không thu phí người học; bảo đảm tuân thủ quy định pháp luật đối với giáo viên, tình nguyện viên nước ngoài, quyền tác giả, quyền hình ảnh và bảo vệ trẻ em. Hồ sơ đầy đủ về phối hợp, đồng thuận sử dụng hình ảnh và danh sách liên quan được lưu trữ, đối chiếu và nộp kèm hồ sơ dự thi theo yêu cầu của Ban Tổ chức.",
-  "note_en": "The website clearly distinguishes implemented activities from proposals and future directions. Community activities are provided free of charge to learners and comply with applicable requirements concerning foreign teachers and volunteers, copyright, image rights and child protection. Full cooperation records, image-use consent documents and relevant lists are retained for verification and submitted with the award dossier as required by the Organising Committee.",
+  "note_vi": "Website phân định rõ các hoạt động đã triển khai với những nội dung đề xuất, định hướng phát triển. Các hoạt động cộng đồng được tổ chức trên nguyên tắc không thu phí người học; bảo đảm tuân thủ quy định pháp luật đối với giáo viên, tình nguyện viên nước ngoài, quyền tác giả, quyền hình ảnh và bảo vệ trẻ em. Hồ sơ đầy đủ về phối hợp, đồng thuận sử dụng hình ảnh và danh sách liên quan được lưu trữ, đối chiếu.",
+  "note_en": "The website clearly distinguishes implemented activities from proposals and future directions. Community activities are provided free of charge to learners and comply with applicable requirements concerning foreign teachers and volunteers, copyright, image rights and child protection. Full cooperation records, image-use consent documents and relevant lists are retained for verification.",
   "foot_vi": "Sáng kiến “Lớp học biên cương - Border Classroom” · Đơn vị đề xuất: Công ty TNHH Giáo dục và Đào tạo Clever Kids (Anh ngữ Clever Junior) · Chủ nhiệm: Bà Vũ Kim Dung. Trung thực – không phóng đại – bảo vệ trẻ em – không thương mại hóa hình ảnh trẻ em.",
   "foot_en": "Initiative “Border Classroom” · Proposed by Clever Kids Education Co., Ltd (Clever Junior English) · Author: Ms. Vu Kim Dung. Honest – no exaggeration – child protection – no commercial use of children’s images.",
   "model_intro_vi": "Mô hình “Lớp học biên cương – Border Classroom” được triển khai theo ba cấu phần:",
